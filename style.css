@@ -1,0 +1,139 @@
+body {
+    background-color: rgb(242, 215, 255);
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.main {
+    background-color: #fff;
+    width: 1440px;
+    height: 1024px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.d1,
+.d2,
+.d3,
+.d4,
+.d5,
+.d6,
+.d7,
+.d8,
+.d9,
+.d10,
+.d11,
+.d12 {
+    border-radius: 10px;
+    margin-top: 30px;
+    background-color: rgb(200, 90, 255);
+    width: 240px;
+    height: 240px;
+    display: flex;
+}
+
+.d9,
+.d10,
+.d11,
+.d12 {
+    margin-bottom: 30px;
+}
+
+.d3 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 25%;
+    flex-wrap: wrap;
+}
+
+.d1,
+.d5 {
+    justify-content: start;
+}
+
+.d2 {
+    flex-direction: column;
+}
+
+.d4,
+.d8 {
+    justify-content: space-between;
+}
+
+.d5 {
+    justify-content: start;
+}
+
+.d6 {
+    justify-content: end;
+}
+
+.d7 {
+    justify-content: center;
+}
+
+.d10 {
+    align-items: end;
+}
+
+.d11 {
+    align-items: center;
+}
+
+.d12 {
+    justify-content: space-evenly;
+}
+
+.b1,
+.b2,
+.b3,
+.b4,
+.b5,
+.b6,
+.b7,
+.b8,
+.b9,
+.b10,
+.b11,
+.b12,
+.b13,
+.b14,
+.b15,
+.b16,
+.b17,
+.b18,
+.b19,
+.b20,
+.b21,
+.b22,
+.b23,
+.b24,
+.b25,
+.b26,
+.b27,
+.b28,
+.b29,
+.b30,
+.b31,
+.b32,
+.b33,
+.b34,
+.b35,
+.b36,
+.b37,
+.b38 {
+    margin: 3px;
+    background-color: orange;
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+}
